@@ -70,6 +70,13 @@ winget install Git.Git
 winget install Microsoft.VisualStudio.2022.BuildTools
 ```
 
+Verify is CMake, Git, MS VS2022 BuildTools are installed
+
+```powershell
+cmake --version
+```
+
+
 ### Linux (Ubuntu / Debian)
 
 ```bash
